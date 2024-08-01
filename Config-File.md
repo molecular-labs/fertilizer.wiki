@@ -1,0 +1,23 @@
+# Understanding the config file
+
+The config file stores your settings and configuration for using `fertilizer`.
+
+This file will automatically be used if it's found at `src/config.json`. If it's in another location (like when using Docker) you can specify it's location with the `-c` flag.
+
+## Location
+
+**Non-Docker:** `src/config.json`
+**Docker:** Inside the directory you mounted to `/config` as `config.json`.
+
+## Mandatory settings
+
+- **`red_key`:** The API key you've generated for RED
+- **`ops_key`:** The API key you've generated for OPS
+
+## Direct torrent injection settings (optional)
+
+⚠️ Be sure to read the Wiki on direct torrent injection before messing around with these settings ⚠️
+
+- **`inject_torrents`:** Enables direct torrent injection when set to `true`. Defaults to `false`
+- **`injection_link_directory`:** Where to link the files that have been downloaded by the original torrent. Required if `inject_torrents` is enabled
+- **`deluge_rpc_url`:** The URL used to connect with Deluge. Examples: `http://:pass@localhost:8112/json` or `http://deluge:8112/json`
