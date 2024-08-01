@@ -7,8 +7,12 @@
 
 Fertilizer is a cross-seeding tool for RED and OPS
 
+> [!IMPORTANT]
+> This software is provided without warranty, at your own risk, etc etc. Essentially, I make no promises about the functionality or safety of this program and you're responsible for anything that happens to your accounts on either platform.
+
 ## Table of Contents
 
 1. [Installation](https://github.com/moleculekayak/fertilizer/wiki/Installation)
 2. [Usage](https://github.com/moleculekayak/fertilizer/wiki/Usage)
-   - Understanding the config file
+   - [Understanding the config file](https://github.com/moleculekayak/fertilizer/wiki/Config-File)
+3. Direct torrent injection (advanced)
