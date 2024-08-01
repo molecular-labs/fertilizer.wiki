@@ -9,6 +9,6 @@ Fertilizer is a cross-seeding tool for RED and OPS
 
 ## Table of Contents
 
-1. Installation
+1. [Installation](https://github.com/moleculekayak/fertilizer/wiki/Installation)
 2. Usage
    - Understanding the config file
