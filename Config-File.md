@@ -20,4 +20,4 @@ This file will automatically be used if it's found at `src/config.json`. If it's
 
 - **`inject_torrents`:** Enables direct torrent injection when set to `true`. Defaults to `false`
 - **`injection_link_directory`:** Where to link the files that have been downloaded by the original torrent. Required if `inject_torrents` is enabled
-- **`deluge_rpc_url`:** The URL used to connect with Deluge. The usual format is `http://:<password>@host:port/json` but you can skip the `:<password>@` portion if you don't use a password. Examples: `http://:pass@localhost:8112/json` or `http://deluge:8112/json`
+- **`deluge_rpc_url`:** The URL used to connect with Deluge. The usual format is `http://:<password>@<host>:<port>/json` but you can skip the `:<password>@` portion if you don't use a password. Examples: `http://:pass@localhost:8112/json` or `http://deluge:8112/json`
