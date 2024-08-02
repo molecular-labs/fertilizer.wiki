@@ -29,7 +29,7 @@ Since I'm not going to type that out every time, I'm going to assume one of the 
 
 ## Scanning a directory
 
-This is when you want to analyze your entire library of active torrents and generate new torrents cross-seed as many files as possible. This is where most people start and it's safe to run this multiple times since it'll ignore duplicates.
+This is when you want to analyze your entire library of active torrents and generate new torrents to cross-seed as many files as possible. This is where most people start and it's safe to run this multiple times since it'll ignore duplicates.
 
 ### Non-Docker:
 
