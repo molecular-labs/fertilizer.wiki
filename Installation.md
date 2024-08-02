@@ -27,6 +27,21 @@
 3. Once installed, edit the `config.json` file in your specified config directory
 4. Run the app! It runs in server mode by default
 
-## Portainer
+## Docker Compose (incl. Portainer)
 
-Coming soon!
+```yaml
+services:
+  fertilizer:
+    image: ghcr.io/moleculekayak/fertilizer:latest
+    ports:
+      - 9713:9713
+    volumes:
+      # !TODO! Change the paths to the correct path on your system
+      - /shares/appdata/fertilizer:/config
+      - /shares/appdata/deluge/state:/torrents
+      - /shares/bittorrent:/data
+    command: fertilizer -o /data/fertilizer/torrent-files -i /torrents -c /config/config.json --server
+```
+
+1. Once installed, edit the `config.json` file in your specified config directory
+2. Run the app! The `command` sets it to run in server mode
