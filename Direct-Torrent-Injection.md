@@ -34,7 +34,7 @@ The distinction between your "output directory" (the `-o` flag in the CLI) and t
 
 Since you've read the blurb on the `/data` directory, I won't reiterate that here other than to say that this only works if there's a `/data` directory mapped to your torrent client and it's the _exact_ same directory you've mounted to `/data` for `fertilizer`.
 
-For my setup, I have an instance of Deluge provided by the `binhex-delugevpn` container. It maps the `/shares/bittorrent` directory on my host to the `/data` directory within the container. If I were to run `ls /shares/bittorrent` on the host, you'd see it holds directories related to torrenting like `complete` and `incomplete`. If this sounds like your setup, you shouldn't need to do anything from the perspective of your torrent client's Docker container.
+For my setup I have an instance of Deluge provided by the `binhex-delugevpn` container. It maps the `/shares/bittorrent` directory on my host to the `/data` directory within the container. If I were to run `ls /shares/bittorrent` on the host, you'd see it holds directories related to torrenting like `complete` and `incomplete`. If this sounds like your setup, you shouldn't need to do anything from the perspective of your torrent client's Docker container.
 
 In `fertilizer`, here's my `config.json`:
 
