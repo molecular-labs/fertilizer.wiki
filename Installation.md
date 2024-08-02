@@ -18,10 +18,15 @@
 3. `docker run --rm -v /host/path/to/config:/config ghcr.io/moleculekayak/fertilizer:latest`
 4. Generate API keys for RED and OPS then add them to `config.json` in your specified config directory
 
-## Portainer
-
-Coming soon!
 
 ## Unraid
+
+1. Search for `fertilizer` in the Unraid Community Apps store
+2. Install it, optionally changing the `-o` argument in the `Post Arguments` section to match your preference
+    - NOTE: You can see the `Post Arguments` section by clicking `Basic View` in the upper right
+3. Once installed, edit the `config.json` file in your specified config directory
+4. Run the app! It runs in server mode by default
+
+## Portainer
 
 Coming soon!
