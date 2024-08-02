@@ -18,7 +18,7 @@ docker run \
   -v /shares/appdata/fertilizer:/config \
   -v /shares/appdata/deluge/state:/torrents \
   -v /shares/bittorrent:/data \
-  ghcr.io/moleculekayak/fertilizer:alpha
+  ghcr.io/moleculekayak/fertilizer:latest
 ```
 
 Since I'm not going to type that out every time, I'm going to assume one of the following:
