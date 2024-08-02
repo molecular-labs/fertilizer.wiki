@@ -58,7 +58,7 @@ python3 main.py -f /path/to/single/file.torrent -o /path/to/output/folder
 ### Docker:
 
 ```
-fertilizer -f /torrents/<filename>.torrent -o /data/fertilizer/torrent-files -c /config/config.json
+fertilizer -f /torrents/<filename (usually the infohash)>.torrent -o /data/fertilizer/torrent-files -c /config/config.json
 ```
 
 ## Server mode (experimental)
