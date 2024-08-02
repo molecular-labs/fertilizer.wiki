@@ -34,7 +34,7 @@ The distinction between your "output directory" (the `-o` flag in the CLI) and t
 
 Since you've read the blurb on the `/data` directory, I won't reiterate that here other than to say that this only works if there's a `/data` directory mapped to your torrent client and it's the _exact_ same directory you've mounted to `/data` for `fertilizer`.
 
-For my setup I have an instance of Deluge provided by the `binhex-delugevpn` container. It maps the `/shares/bittorrent` directory on my host to the `/data` directory within the container. If I were to run `ls /shares/bittorrent` on the host, you'd see it holds directories related to torrenting like `complete` and `incomplete`. If this sounds like your setup, you shouldn't need to do anything from the perspective of your torrent client's Docker container.
+For my setup I have an instance of Deluge provided by the `binhex-delugevpn` container. It maps the `/shares/bittorrent` directory on my host to the `/data` directory within the container. If I were to run `ls /shares/bittorrent` on the host you'd see it holds directories related to torrenting like `complete` and `incomplete`. If this sounds like your setup then you shouldn't need to do anything from the perspective of your torrent client's Docker container!
 
 In `fertilizer`, here's my `config.json`:
 
@@ -58,7 +58,8 @@ From there, I'd run a test scan of a single file to ensure everything works. You
 
 Assuming the test run worked as expected, this is when I'd switch to [server mode](https://github.com/moleculekayak/fertilizer/wiki/Usage#server-mode-experimental). If you have everything set up correctly, here's how the flow works out:
 
-1. My torrent client completes a download
-2. This invokes the script I've set up which informs the `fertilizer` server to check this newly completed torrent
-3. Iff this newly completed torrent is cross-seedable, a new `.torrent` file is generated and placed in your output directory. Simultaneously, the original torrent's data files are copied (hardlinked) to your `injection_link_directory`
-4. Your torrent client is informed of this new torrent and the location of the copied files. It automatically checks the files and begins seeding!
+1. The `fertilizer` server is started with `fertilizer -i /torrents -o /data/<your output dir> -c /config/config.json --server`
+2. The torrent client completes a download
+3. This invokes the script I've set up which informs the `fertilizer` server to check this newly completed torrent
+4. Iff this newly completed torrent is cross-seedable, a new `.torrent` file is generated and placed in your output directory. Simultaneously, the original torrent's data files are copied (hardlinked) to your `injection_link_directory`
+5. Your torrent client is informed of this new torrent and the location of the copied files. It automatically checks the files and begins seeding!
