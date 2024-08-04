@@ -23,9 +23,9 @@ docker run \
 
 Since I'm not going to type that out every time, I'm going to assume one of the following:
 
-- You're using Docker Compose or a Docker management system to handle that configuration
 - You've set the above as a bash alias named `fertilizer`, or;
-    - IMPORTANT: if you go this route you have to append one final `fertilizer` to the alias. So ultimately the alias would look like `alias fertilizer="docker run [...] ghcr.io/moleculekayak/fertilizer:latest fertilizer"` 
+    - IMPORTANT: if you go this route you have to append one final `fertilizer` to the alias. So ultimately the alias would look like `alias fertilizer="docker run [...] ghcr.io/moleculekayak/fertilizer:latest fertilizer"`
+- You're using Docker Compose or a Docker management system to handle that configuration, or;
 - You've added the `-it` flags and appended `/bin/bash` to run a bash shell within the container. This gives you access to the `fertilizer` command so usage would be the same as if you set an alias
 
 ## Scanning a directory
