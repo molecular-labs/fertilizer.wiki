@@ -74,7 +74,7 @@ This is not recommended for non-Docker installs.
 fertilizer -i /torrents -o /data/fertilizer/torrent-files -c /config/config.json --server
 ```
 
-The server will be launched on port `9713`. Most torrent clients can run a script when a file has torrent has completed. Set up one of these scripts like so to automate cross-seed generation:
+The server will be launched on port `9713`. Most torrent clients can run a script when a torrent has completed. Set up one of these scripts like so to automate cross-seed generation:
 
 **Deluge:**
 
