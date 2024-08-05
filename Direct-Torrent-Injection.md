@@ -6,7 +6,7 @@
 > [!IMPORTANT]
 > This is considered experimental and only recommended for Docker users. By using this and providing feedback, you're helping me improve this tool for everyone BUT you're taking all the usual risks inherent to experimental features. 
 
-Direct torrent injection is only available for Deluge, but an adapter for qBittorrent is in progress.
+Direct torrent injection is available for Deluge and qBittorrent. No other clients are planned but feel free to create a PR if you want to add another client!
 
 ## Before you start
 
@@ -16,7 +16,7 @@ Direct torrent injection is only available for Deluge, but an adapter for qBitto
 ## Setup
 
 - In your config file, set appropriate values for `inject_torrents` and `injection_link_directory`
-- In your config file, set authentication details for your torrent client. Currently that's only `deluge_rpc_url`
+- In your config file, set authentication details for your torrent client (`deluge_rpc_url` OR `qbittorrent_url`)
 
 That's it! Your connection to your torrent client will be validated before every `fertilizer` command (except `--help`, of course)
 
