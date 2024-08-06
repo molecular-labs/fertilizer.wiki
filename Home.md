@@ -5,7 +5,7 @@
 
 ---
 
-Fertilizer is a cross-seeding tool for RED and OPS
+Fertilizer is a cross-seeding tool for Redacted (RED/PTH) and Orpheus (OPS/APL).
 
 > [!IMPORTANT]
 > This software is provided without warranty, at your own risk, etc etc. Essentially, I make no promises about the functionality or safety of this program and you're responsible for anything that happens to your accounts on either platform.
