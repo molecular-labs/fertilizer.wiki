@@ -28,6 +28,10 @@ Since I'm not going to type that out every time, I'm going to assume one of the 
 - You're using Docker Compose or a Docker management system to handle that configuration, or;
 - You've added the `-it` flags and appended `/bin/bash` to run a bash shell within the container. This gives you access to the `fertilizer` command so usage would be the same as if you set an alias
 
+## Configurable CLI Arguments
+
+Each command has a handful of arguments that will change based on your setup. The examples below will need to be changed if you're using a non-Docker setup. If you're using Docker you can consider the examples to be a best-practice but you can change to fit your needs.
+
 ## Scanning a directory
 
 This is when you want to analyze your entire library of active torrents and generate new torrents to cross-seed as many files as possible. This is where most people start and it's safe to run this multiple times since it'll ignore duplicates.
