@@ -1,10 +1,13 @@
 # Direct Torrent Injection (experimental)
 
+> [!IMPORTANT]
+> This is considered experimental and only recommended for Docker users. By using this and providing feedback, you're helping me improve this tool for everyone BUT you're taking all the usual risks inherent to experimental features.
+
 > [!WARNING]
 > This is advanced functionality. Experience with tools like [cross-seed](https://www.cross-seed.org) is recommended. If you're new to this tool or cross-seeding in general, make sure you're comfortable with the basic functionality of this program first.
 
-> [!IMPORTANT]
-> This is considered experimental and only recommended for Docker users. By using this and providing feedback, you're helping me improve this tool for everyone BUT you're taking all the usual risks inherent to experimental features. 
+>[!IMPORTANT]
+> This guide assumes you've set up your torrent clients according to the [TRaSH guides](https://trash-guides.info/Downloaders/). Injection is possible with other setups if you're knowledgeable in Docker but no guides or support will be offered
 
 Direct torrent injection is available for Deluge and qBittorrent. No other clients are planned but feel free to create a PR if you want to add another client!
 
