@@ -2,7 +2,7 @@
 
 The config file stores your settings and configuration for using `fertilizer`.
 
-This file will automatically be used if it's found at `src/config.json`. If it's in another location (like when using Docker) you can specify it's location with the `-c` flag.
+This file will automatically be used if it's found at `src/config.json`. If it's in another location (like when using Docker) you can specify its location with the `-c` flag.
 
 ## Location
 
