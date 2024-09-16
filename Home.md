@@ -14,5 +14,5 @@ fertilizer is a cross-seeding tool for Redacted and Orpheus. Supports cross-seed
 
 1. [Installation](https://github.com/moleculekayak/fertilizer/wiki/Installation)
 2. [Usage](https://github.com/moleculekayak/fertilizer/wiki/Usage)
-   - [Understanding the config file](https://github.com/moleculekayak/fertilizer/wiki/Config-File)
+   - [Understanding fertilizer configuration](https://github.com/moleculekayak/fertilizer/wiki/Configuration)
 3. [Direct torrent injection](https://github.com/moleculekayak/fertilizer/wiki/Direct-Torrent-Injection) (advanced)
