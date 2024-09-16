@@ -1,13 +1,19 @@
-# Understanding the config file
+# Understanding fertilizer configuration
 
-The config file stores your settings and configuration for using `fertilizer`.
+You can configure fertilizer two ways - either through a file or through environment variables.
+
+## Config file location
 
 This file will automatically be used if it's found at `src/config.json`. If it's in another location (like when using Docker) you can specify its location with the `-c` flag.
 
-## Location
-
 **Non-Docker:** `src/config.json`
 **Docker:** Inside the directory you mounted to `/config` as `config.json`.
+
+## Config environment variables
+
+All config options can also be given as environment variables. The name of the env var is the same as you'd find in the config file except in all caps. For instance, if you want to set the `injection_link_directory`, you'd set the `INJECTION_LINK_DIRECTORY` env var.
+
+You can combine env vars and a config file. The config file takes precedence over env vars.
 
 ## Mandatory settings
 
