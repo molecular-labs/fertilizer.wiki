@@ -7,6 +7,7 @@ You can configure fertilizer two ways - either through a file or through environ
 This file will automatically be used if it's found at `src/config.json`. If it's in another location (like when using Docker) you can specify its location with the `-c` flag.
 
 **Non-Docker:** `src/config.json`
+
 **Docker:** Inside the directory you mounted to `/config` as `config.json`.
 
 ## Config environment variables
