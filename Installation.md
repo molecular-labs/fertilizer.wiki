@@ -4,6 +4,7 @@
 
 1. Download and extract `fertilizer.zip` from the [latest release](https://github.com/moleculekayak/fertilizer/releases/latest)
 2. Install dependencies with `pip install -r requirements.txt`
+   - NOTE: The minimum supported Python version is 3.10
 3. Generate API keys for RED and OPS then add them to `src/config.json`
 
 ## Docker
