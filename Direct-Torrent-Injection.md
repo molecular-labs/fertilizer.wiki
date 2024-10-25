@@ -19,7 +19,7 @@ Direct torrent injection is available for Deluge and qBittorrent. No other clien
 ## Setup
 
 - In your config file, set appropriate values for `inject_torrents` and `injection_link_directory`
-- In your config file, set authentication details for your torrent client (`deluge_rpc_url` OR `qbittorrent_url`)
+- In your config file, set authentication details for your torrent client (`deluge_rpc_url` OR `qbittorrent_url` OR `transmission_rpc_url`)
 
 That's it! Your connection to your torrent client will be validated before every `fertilizer` command (except `--help`, of course)
 
