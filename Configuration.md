@@ -35,3 +35,5 @@ You can combine env vars and a config file. The config file takes precedence ove
     - Examples: `http://:supersecret@localhost:8112/json` or `http://deluge:8112/json`
 - **`qbittorrent_url`:** The URL used to connect with qBittorrent provided in the format `http://<username>:<password>@<host>:<port>`. However, many setups bypass authentication for local/whitelisted IPs so you may be able to omit the `<username>:<password>@`.
     - Examples: `http://admin:supersecret@localhost:8080` or `http://qbittorrent:8080`
+- **`transmission_rpc_url`:** The URL used to connect with Transmission provided in the format `http://<username>:<password>@<host>:<port>`. However, many setups bypass authentication for local/whitelisted IPs so you may be able to omit the `<username>:<password>@`
+    - Examples: `http://admin:supersecret@localhost:51314` or `http://transmission:51314`
