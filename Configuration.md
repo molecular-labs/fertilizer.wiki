@@ -4,7 +4,7 @@ You can configure fertilizer two ways - either through a file or through environ
 
 ## Config file
 
-This file will automatically be used if it's found at `src/fertilizer/config.json`. If it's in another location (like when using Docker) you can specify its location with the `-c` flag.
+This file will automatically be used if it's found at `src/fertilizer/config.json`. If it's in another location (like when installing via PyPi or Docker) you can specify its location with the `-c` flag.
 
 **Non-Docker:** `src/config.json`
 
