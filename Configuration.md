@@ -6,9 +6,13 @@ You can configure fertilizer two ways - either through a file or through environ
 
 This file will automatically be used if it's found at `src/fertilizer/config.json`. If it's in another location (like when installing via PyPi or Docker) you can specify its location with the `-c` flag.
 
-**Non-Docker:** `src/fertilizer/config.json`
+#### Default Locations:
+
+**PyPi Install:** You can create your `config.json` in any directory that you'd like (see: [Installation](https://github.com/moleculekayak/fertilizer/wiki/Installation)). Once created, you pass it to fertilizer with the `-c` flag: `fertilizer [...] -c /path/to/config.json`
 
 **Docker:** Inside the directory you mounted to `/config` as `config.json`
+
+**Direct download:** `src/fertilizer/config.json`
 
 ## Config environment variables
 
