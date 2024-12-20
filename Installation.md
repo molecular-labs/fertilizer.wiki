@@ -1,11 +1,21 @@
 # Installation
 
-## Direct Download
+## PyPi Download
 
-1. Download and extract `fertilizer.zip` from the [latest release](https://github.com/moleculekayak/fertilizer/releases/latest)
-2. Install dependencies with `pip install -r requirements.txt`
-   - NOTE: The minimum supported Python version is 3.10
-3. Generate API keys for RED and OPS then add them to `src/config.json`
+1. Ensure you have Python >= 3.11 installed
+2. Run `pip install fertilizer`
+  - Use `pipx install fertilizer` if you have pipx installed
+3. Navigate to the directory that you want to hold your fertilizer config
+4. Create a file called `config.json` with the following contents:
+
+```json
+{
+  "red_key": "<RED KEY HERE>",
+  "ops_key": "<OPS KEY HERE>"
+}
+```
+
+See the [Configuration Docs](https://github.com/moleculekayak/fertilizer/wiki/Configuration) for more
 
 ## Docker
 
@@ -46,3 +56,10 @@ services:
 
 1. Once installed, edit the `config.json` file in your specified config directory
 2. Run the app! The `command` sets it to run in server mode
+
+## Direct Download (not recommended)
+
+1. Download and extract `fertilizer.zip` from the [latest release](https://github.com/moleculekayak/fertilizer/releases/latest)
+2. Install fertilizer with `pip install --trusted-host pypi.python.org .`
+   - NOTE: The minimum supported Python version is 3.10
+3. Generate API keys for RED and OPS then add them to `src/fertilizer/config.json`
