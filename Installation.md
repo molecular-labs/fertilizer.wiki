@@ -4,7 +4,7 @@
 
 1. Ensure you have Python >= 3.11 installed
 2. Run `pip install fertilizer`
-  - Use `pipx install fertilizer` if you have pipx installed
+   - Use `pipx install fertilizer` if you have pipx installed
 3. Navigate to the directory that you want to hold your fertilizer config
 4. Create a file called `config.json` with the following contents:
 
